@@ -1,0 +1,18 @@
+# UnlimitedBD TrueNAS MCP
+
+> Serve read-only TrueNAS middleware system-version and storage pool health summaries through a local MCP server.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [MCP server](server.py)
+- [Core](core.py)
+- [Fixture](example-fixture.json)
+- [Core tests](test_core.py)
+- [Protocol tests](test_protocol.py)
+- [License](LICENSE)
+
+Inputs: Operator-selected trusted local midclt executable, or synthetic middleware response fixture. No tool accepts middleware method names, commands, paths or credentials.
+Outputs: TrueNAS version and aggregated pool status and healthy/unhealthy/unknown counts, without pool names, GUIDs, disk serials or mount paths.
+Limits: Uses fixed midclt call system.info and pool.query only, as an already authorized local OS account. No sudo, configuration changes, storage commands, remote SSH or arbitrary middleware methods. Requires locally permitted middleware read access. Windows and generic Linux use synthetic fixtures for testing; live operation targets TrueNAS only.

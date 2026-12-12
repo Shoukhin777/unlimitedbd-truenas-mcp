@@ -1,0 +1,18 @@
+{
+  "system.info": {
+    "version": "demo",
+    "hostname": "synthetic-omitted"
+  },
+  "pool.query": [
+    {
+      "name": "demo",
+      "status": "ONLINE",
+      "healthy": true
+    },
+    {
+      "name": "demo2",
+      "status": "DEGRADED",
+      "healthy": false
+    }
+  ]
+}
